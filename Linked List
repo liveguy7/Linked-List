@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
 
-//Linked List using C++
+//Linked List Programming using C++
 class Node {
     public: int key;
     public: int data;
